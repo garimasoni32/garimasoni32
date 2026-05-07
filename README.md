@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+My name is Garima Soni. I'm a Technical Writer. 
+
 <!--
 **garimasoni32/garimasoni32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
